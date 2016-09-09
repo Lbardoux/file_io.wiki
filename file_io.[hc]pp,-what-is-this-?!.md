@@ -40,11 +40,15 @@ int main(int argc, char **argv)
 }
 ```
 ### readFromLine()
-When you're talking about parsing, classic formats already got a full bunch of efficient libraries (about xml, json, ...)
+When you're talking about parsing, classic formats already got a full bunch of efficient libraries (about xml, json, ...).
 But for a simple format file, there is not such things.
+
 And I'm not talking about your own style for file formatting.
+
 Anyway, some formats work like that :
+
 `int int int`
+
 `float float float float`
 And that's where this function will help you !
 ```c++
