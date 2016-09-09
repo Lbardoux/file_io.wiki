@@ -50,7 +50,8 @@ And I'm not talking about your own style for file formatting.
 Anyway, some formats work like that :
 
 `int int int` or `float float float float`
-And that's where this function will help you !
+
+In those cases, this function will help you !
 ```c++
 #include <string>
 #include <fstream>
