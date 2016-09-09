@@ -10,6 +10,7 @@ As it name suggests, it will open a file as read only.
 ```c++
 #include <string>
 #include <fstream>
+#include "file_io.hpp"
 
  int main(void)
  {
@@ -30,6 +31,7 @@ Using argv[0], this function will give you the absolute path of this file, and y
 ```c++
 #include <string>
 #include <iostream>
+#include "file_io.hpp"
 
 int main(int argc, char **argv)
 {
@@ -47,10 +49,17 @@ And I'm not talking about your own style for file formatting.
 
 Anyway, some formats work like that :
 
-`int int int`
-
-`float float float float`
+`int int int` or `float float float float`
 And that's where this function will help you !
 ```c++
+#include <string>
+#include <fstream>
+#include "file_io.hpp"
 
+int main(void)
+{
+std::ifstream file;
+   
+   return 0;
+}
 ```
