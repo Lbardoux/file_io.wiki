@@ -7,8 +7,9 @@ The library is only compose of 3 functions, so at least it is not complicated to
 ## Functions example
 ###  openFileAsReadOnly()
 As it name suggests, it will open a file as read only.
-`#include <string>`
-`#include <fstream>`
+```c++
+#include <string>
+#include <fstream>
 
  int main(void)
  {
@@ -18,4 +19,5 @@ As it name suggests, it will open a file as read only.
     // Do whatever you want with this file ...
     file.close();
     return 0;
- }`
+ }
+```
