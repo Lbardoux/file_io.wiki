@@ -21,3 +21,21 @@ As it name suggests, it will open a file as read only.
     return 0;
  }
 ```
+
+### getFullNameOfFile()
+This one is particular, it's base on a common issue, about getting the right name for a file on your project tree.
+For example, from the root, your file name is : `assets/xml/myFile.xml`
+But, if you launch your program for another directory, it won't work (obviously).
+Using argv[0], this function will give you the absolute path of this file, and you just have to care about the path from the root of your project.
+```c++
+#include <string>
+#include <iostream>
+
+int main(int argc, char **argv)
+{
+   std::string fullname;
+   getFullNameOfFile("assets/xml/myFile.xml", argv[0], fullname);
+   std::cout << "Absolute path : " << fullname << std::endl;
+   return 0;
+}
+```
