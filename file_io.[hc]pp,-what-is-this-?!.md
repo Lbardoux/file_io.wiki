@@ -54,12 +54,24 @@ And that's where this function will help you !
 ```c++
 #include <string>
 #include <fstream>
+#include <vector>
 #include "file_io.hpp"
 
 int main(void)
 {
-std::ifstream file;
-   
+   std::ifstream file;
+   openFileAsReadOnly(std::string("test.txt"), file);
+   std::vector<int> vec;
+   try
+   {
+      vec = readFromLine<int, std::vector>(file);
+      // work with this line, an empty container means there was a line with the wrong format.
+   }
+   catch(std::string &exception)
+   {
+       std::cout << "EOF" << std::endl;
+   }
+   file.close();
    return 0;
 }
 ```
