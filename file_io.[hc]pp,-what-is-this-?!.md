@@ -7,7 +7,7 @@ The library is only compose of 3 functions, so at least it is not complicated to
 ## Functions example
 ###  openFileAsReadOnly()
 As it name suggests, it will open a file as read only.
-`#include <string>
+`#include <string>`
  #include <fstream>
 
  int main(void)
